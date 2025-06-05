@@ -1,5 +1,3 @@
-Welcome to the 2025Su-ByteSquad wiki!
-
 # 🏋️ Gymnetic – Sprint 0 Wiki
 
 **Team:** Byte Squad  
