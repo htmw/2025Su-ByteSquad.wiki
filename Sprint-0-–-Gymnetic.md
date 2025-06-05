@@ -39,9 +39,6 @@ Welcome to the 2025Su-ByteSquad wiki!
 ---
 
 ## 🌟 MVP – Minimal Viable Product  
-**By: Diiyya Patel**
-
-## 🌟 MVP – Minimal Viable Product  
 **(By: Diiyya Patel)**  
 
 The MVP version of Gymnetic includes a core e-commerce experience for fitness users. It provides:
