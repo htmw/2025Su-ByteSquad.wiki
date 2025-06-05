@@ -7,12 +7,12 @@ Instructor: Prof. Henry Wong
 ---
 
 ## 📘 About the Project  
-**Gymnetic** is a fitness-focused web application built to simplify training and supplement decisions.  
-We combine personalized fitness recommendations with a trainer-backed supplement shop — all powered by a clean React frontend, robust Java backend, and MySQL database.
+**Gymnetic** is a fitness-focused web application that simplifies workout planning and supplement selection.  
+We combine personalized trainer recommendations with an integrated e-commerce experience — built on a robust tech stack using React, Java Spring Boot, and MySQL.
 
 ---
 
-## 🚀 Current Wiki Pages  
+## 🚀 Wiki Pages Overview  
 
 | 🧾 Sprint | 📄 Description | 🔗 Link |
 |----------|----------------|--------|
@@ -22,24 +22,18 @@ We combine personalized fitness recommendations with a trainer-backed supplement
 
 ---
 
-## 👩‍💻 Meet Team Byte Squad
-
-| Name | Role |
-|------|------|
-| **Jia Lau** | Product Overview • AI Logic • Problem Statement |
-| **Adam Miftahelidrissi** | Timeline • Introduction |
-| **Diiyya Patel** | MVP • Wiki Management |
-| **Samiha Shareef** | Benefits • Target Demographics |
-| **Marlen Cuevas** | Personas • Tech Stack |
-
----
-
-## 🧪 Tech Stack  
+## ⚙️ Tech Stack & Tools
 
 - **Frontend:** React.js  
 - **Backend:** Java (Spring Boot + Maven)  
 - **Database:** MySQL  
-- **Tools:** GitHub, Zoom, YouTube, Postman, VS Code  
+- **Development Tools:**  
+   - IntelliJ IDEA (IDE)  
+   - GitHub (version control)  
+   - Zoom (team meetings)  
+   - YouTube (presentations)  
+   - AWS (cloud services)  
+   - Docker (containerized backend + DB deployment in progress)
 
 ---
 
@@ -47,17 +41,17 @@ We combine personalized fitness recommendations with a trainer-backed supplement
 
 📂 [Click to view the project repo on GitHub](https://github.com/htmw/2025Su-ByteSquad)
 
-All sprint files, deliverables, and documentation are hosted and updated here.
+All sprint files, deliverables, and documentation are hosted here and updated continuously.
 
 ---
 
-## 📝 Updates & Notes
+## 📝 Project Notes & Updates
 
-- ✅ Sprint 0 Completed – MVP finalized, backend initialized (users table + DB live)  
-- 🛠 Sprint 1 Development In Progress  
-- 🎯 AI-based personalization planned for Sprint 2  
+- ✅ Sprint 0 Completed – MVP scoped and backend initialized  
+- 🛠 Sprint 1 Development In Progress – Docker setup for backend/db  
+- 🎯 Sprint 2 Goal – Integrate AI for personalized recommendations  
 
 ---
 
-_Maintained with consciousness by the Byte Squad_  
-Powered by caffeine, commits, and teamwork ☕🧠💪
+> _Wiki managed by the Byte Squad team as part of CS691 Capstone_  
+> Maintained with focus, caffeine, and clean Git commits ☕🧠💪
