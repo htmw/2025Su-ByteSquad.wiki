@@ -41,11 +41,23 @@ Welcome to the 2025Su-ByteSquad wiki!
 ## 🌟 MVP – Minimal Viable Product  
 **By: Diiyya Patel**
 
-- Registration/login  
-- Profile setup  
-- Trainer dashboard  
-- Supplement recommendation  
-- Dummy shop cart  
+## 🌟 MVP – Minimal Viable Product  
+**(By: Diiyya Patel)**  
+
+The MVP version of Gymnetic includes a core e-commerce experience for fitness users. It provides:
+
+1. 👤 **User Registration** – First-time users can sign up and log in  
+2. 🧴 **Supplements Store** – Users can browse gym supplements  
+3. 🛒 **Add to Cart** – Products can be added to a shopping cart  
+4. 💳 **Checkout System** – Users can simulate a checkout process (no real payment)
+
+🧠 Tech Stack:  
+- **Frontend:** React.js  
+- **Backend:** Java (Spring Boot)  
+- **Database:** MySQL  
+
+> 🟢 This MVP allows real-time interaction with the system including account creation and mock purchase flow.
+
 
 > 🔑 MVP = Minimum usable features a real user can try!
 
