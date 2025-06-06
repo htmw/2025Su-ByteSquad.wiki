@@ -7,8 +7,9 @@ Instructor: Prof. Henry Wong
 ---
 
 ## 📘 About the Project  
-**Gymnetic** is a fitness-focused web application that simplifies workout planning and supplement selection.  
-We combine personalized trainer recommendations with an integrated e-commerce experience — built on a robust tech stack using React, Java Spring Boot, and MySQL.
+**Gymnetic** is a fitness-focused web application designed to simplify workout planning and supplement selection.  
+The platform combines personalized trainer-backed supplement recommendations with a clean e-commerce experience.  
+Built with React, Java Spring Boot, and MySQL — Gymnetic is a scalable web app built with performance, personalization, and user accessibility in mind.
 
 ---
 
@@ -16,7 +17,7 @@ We combine personalized trainer recommendations with an integrated e-commerce ex
 
 | 🧾 Sprint | 📄 Description | 🔗 Link |
 |----------|----------------|--------|
-| ✅ Sprint 0 | MVP, Personas, Problem Statement, Setup | [Sprint 0 – Gymnetic](./Sprint-0---Gymnetic) |
+| ✅ Sprint 0 | MVP, Personas, Problem Statement, Setup | [Sprint 0 – Gymnetic](./Sprint-0---Gymnetic.md) |
 | 🔧 Sprint 1 | Core functionality, trainer dashboard | _Coming soon_ |
 | 💻 Sprint 2 | AI logic, testing, tech paper, final MVP | _Coming soon_ |
 
@@ -28,30 +29,62 @@ We combine personalized trainer recommendations with an integrated e-commerce ex
 - **Backend:** Java (Spring Boot + Maven)  
 - **Database:** MySQL  
 - **Development Tools:**  
-   - IntelliJ IDEA (IDE)  
-   - GitHub (version control)  
-   - Zoom (team meetings)  
-   - YouTube (presentations)  
-   - AWS (cloud services)  
-   - Docker (containerized backend + DB deployment in progress)
+  - IntelliJ IDEA (IDE)  
+  - GitHub (version control)  
+  - Zoom (team meetings)  
+  - YouTube (presentations)  
+  - AWS (cloud hosting)  
+  - Docker (backend + database containerization in progress)
 
 ---
 
 ## 🔗 Repository
 
-📂 [Click to view the project repo on GitHub](https://github.com/htmw/2025Su-ByteSquad)
+📂 [View GitHub Repository](https://github.com/htmw/2025Su-ByteSquad)
 
-All sprint files, deliverables, and documentation are hosted here and updated continuously.
-
----
-
-## 📝 Project Notes & Updates
-
-- ✅ Sprint 0 Completed – MVP scoped and backend initialized  
-- 🛠 Sprint 1 Development In Progress – Docker setup for backend/db  
-- 🎯 Sprint 2 Goal – Integrate AI for personalized recommendations  
+All project deliverables, presentations, planning documents, and technical artifacts are hosted here.
 
 ---
 
-> _Wiki managed by the Byte Squad team as part of CS691 Capstone_  
-> Maintained with focus, caffeine, and clean Git commits ☕🧠💪
+## 🧑‍💻 Team Members & Responsibilities
+
+- **Diya Patel** – MVP definition, Sprint 0 wiki lead, final markdown integration  
+- **Jia** – Project overview, AI module planning and future implementation  
+- **Marlen** – Personas creation, technology stack summary  
+- **Adam** – Timeline creation, meeting coordination, sprint planning structure  
+- **Samiha** – Target demographics and user benefits analysis  
+
+---
+
+## 🛠 Sprint Planning Summary
+
+The team held three official planning sessions before submitting Sprint 0:
+
+**📅 May 27, 2025**  
+- Finalized team name: *Byte Squad*  
+- Chose project topic: *Gymnetic*  
+- Assigned wiki and PPT sections  
+- Shared GitHub info and submitted team email to instructor
+
+**📅 June 5, 2025**  
+- Reviewed wiki and presentation drafts over Zoom  
+- Provided peer feedback and ensured consistency  
+- Finalized checklist for Sprint 0 submission
+
+**📅 June 9, 2025 (Planned)**  
+- Record final presentation video  
+- Finalize slide formatting, fonts, and content  
+- Verify wiki links and GitHub uploads before submission
+
+---
+
+## 📆 Sprint Status Updates
+
+- ✅ **Sprint 0:** MVP scoped, GitHub initialized, roles assigned  
+- 🛠 **Sprint 1:** In progress — Docker setup and trainer module started  
+- 🎯 **Sprint 2:** Goal — AI module integration + final MVP testing
+
+---
+
+> _Wiki maintained collaboratively by Byte Squad | CS691 | Summer 2025_  
+> Fueled by clean code, caffeine, and calendar reminders ☕💻✅
