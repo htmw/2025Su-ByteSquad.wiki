@@ -2,100 +2,107 @@
 
 **Team:** Byte Squad  
 **Capstone Course:** CS691 – Summer 2025  
-**Instructor:** Henry Wong  
+**Instructor:** Prof. Henry Wong  
 
 ---
 
-## 📌 Project Overview
+## 📄 Project Description
 
-(Will be filled in by Jia)
+**Gymnetic** is a web-based fitness support app that helps users find the right supplements based on their physical attributes and goals. It combines trainer-backed recommendations with an e-commerce platform, offering a simple, intelligent way to improve workout routines.
 
 ---
 
 ## 🎯 Problem Statement
 
-(Will be filled in by Jia)
+(To be filled in by Jia)
 
 ---
 
 ## 👥 Personas
 
-(To be added by Marlen)
+(To be filled in by Marlen)
 
 ---
 
 ## ⚙️ Tech Stack
 
-(To be added by Marlen)
-
----
-
-## 🧠 AI Implementation
-
-(To be added by Jia)
-
----
-
-## 🌟 MVP – Minimal Viable Product  
-**(By: Diiyya Patel)**  
-
-The MVP version of Gymnetic includes a core e-commerce experience for fitness users. It provides:
-
-1. 👤 **User Registration** – First-time users can sign up and log in  
-2. 🧴 **Supplements Store** – Users can browse gym supplements  
-3. 🛒 **Add to Cart** – Products can be added to a shopping cart  
-4. 💳 **Checkout System** – Users can simulate a checkout process (no real payment)
-
-🧠 Tech Stack:  
 - **Frontend:** React.js  
 - **Backend:** Java (Spring Boot)  
 - **Database:** MySQL  
-
-> 🟢 This MVP allows real-time interaction with the system including account creation and mock purchase flow.
-
-
-> 🔑 MVP = Minimum usable features a real user can try!
+- **Tools:** GitHub, Zoom, IntelliJ, AWS, Docker (in progress)
 
 ---
 
-## 📆 Timeline
+## 🧠 AI Implementation (Planned)
 
-(To be added by Adam)
-
----
-
-## 🤝 Team Working Agreement
-
-- Meet Thursdays @ 7PM  
-- Push to GitHub  
-- Review each other’s slides  
-- No last-minute surprises 😤  
+A basic ML model (Decision Tree) will suggest supplements based on user metrics like height, weight, and goal. Flask API will connect ML with the main backend. This will be implemented in Sprint 2.
 
 ---
 
-## 🧾 Sprint 0 Deliverables  
-*(Links to be added once files are ready)*
+## 🌟 MVP – Minimum Viable Product
 
-- 🎞️ YouTube Video  
-- 📄 Presentation PPT  
-- 📄 Presentation PDF  
-- 🎥 MP4 File  
-- 🧠 Retrospective Video  
-- 🧾 Sprint Planning Video  
+The MVP version of Gymnetic offers:
+1. 👤 **User Registration/Login**  
+2. 🧴 **View Supplements**  
+3. 🛒 **Add to Cart**  
+4. 💳 **Simulated Checkout Flow**
+
+> MVP = First working version users can interact with  
+> Focus: Clean UI, basic functionality, no real payment
 
 ---
 
-## 🔁 Retrospective
+## 🛠 Sprint Planning Sessions
 
-**What went well:**  
-– Team met early  
-– Clear section assignments  
+**📅 Meeting 1 – May 27, 2025**  
+- Finalized team name: **Byte Squad**  
+- Chose project topic: **Gymnetic**  
+- Assigned responsibilities for wiki and presentation slides  
+- Shared GitHub usernames and created team repo  
+- Emailed team info and GitHub links to Professor Wong  
+- Began ongoing collaboration via group chat to track task progress
 
-**What can be improved:**  
-– Early sharing of drafts  
-– GitHub upload learning  
+**📅 Meeting 2 – June 5, 2025**  
+- Reviewed initial drafts of the GitHub wiki and presentation slides over Zoom  
+- Provided peer feedback on MVP definition, tech stack slides, and visual layout  
+- Agreed on consistent formatting, section responsibilities, and GitHub structure  
+- Created internal checklist to ensure readiness of Sprint 0 deliverables
 
-**Actions:**  
-– Use GitHub issues  
-– Assign reviewer weekly  
+**📅 Meeting 3 – June 9, 2025 (Planned)**  
+- Record final Sprint 0 presentation for video submission  
+- Review full slide deck for formatting, consistency, and content accuracy  
+- Verify all files are properly linked and uploaded to GitHub  
+- Final cross-check of wiki and retrospective before final submission
 
+---
+
+## 🔁 Sprint 0 Retrospective
+
+**What went well:**
+- Team met early and regularly  
+- MVP finalized quickly  
+- Clear task division
+
+**What can be improved:**
+- Better internal deadlines  
+
+
+**Action Steps:**
+- Weekly reviewer assignments  
+- Use GitHub issues for small tasks  
+- Practice Git pushes locally
+
+---
+
+## 📂 Sprint 0 Deliverables
+
+- 📄 Presentation Slides (PPT) – **[Link to be added]**  
+- 📄 Presentation PDF – **[Link to be added]**  
+- 🎞️ YouTube Video Link – **[Link to be added]**  
+- 🎥 MP4 Video File – **[Link to be added]**  
+- 🔁 Retrospective Video – **[Link to be added]**  
+- 🗂️ Sprint Planning Recording – **[Link to be added]**
+
+---
+
+> This wiki page was created as part of CS691 – Summer 2025 Capstone under Prof. Henry Wong
