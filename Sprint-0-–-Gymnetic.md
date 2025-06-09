@@ -14,7 +14,7 @@
 
 ## 🎯 Problem Statement
 
-(To be filled in by Jia)
+Starting the gym without any guidance can be daunting, especially for beginners who feel overwhelmed by the amount of information and factors involved in fitness and nutrition. This confusion often leads to frustration and is one of the main reasons many people quit shortly after starting their fitness journey. With **Gymnetic**, we aim to solve this problem by using AI to analyze personal information such as age, height, weight, and more—to recommend the most suitable supplements from our store. This allows customers to focus on their workouts without having to worry about which supplements they need to reach their goals.
 
 ---
 
