@@ -20,7 +20,38 @@
 
 ## 👥 Personas
 
-(To be filled in by Marlen)
+### Persona 1
+**Name:** Maria Castro
+**Age:** 20 years old
+**Height:** 5’5”
+**Weight:** 135lbs
+**Occupation:** Full time student & part-time bookkeeper
+**Experience:** Beginner - only familiar with at home bodyweight workouts 
+**Goals:**
+1. Build Lean Muscle Mass
+2. Learn How to Weightlift
+3. Eat Consistent & Healthy Meals 
+**Pain Points:**
+1. Inexperienced with the gym
+2. Struggles with consistency
+3. Not knowledgeable about eating healthy balanced meals.
+
+### Persona 2
+
+**Name:** James Brown
+**Age:** 28 years old
+**Height:** 6’2”
+**Weight:** 178lbs
+**Occupation:** Retail Sales Associate
+**Experience:** Intermediate - Lifts often but doesn’t keep track of his nutrition & weight in the gym
+**Goals:**
+1. Build Muscle Mass & Strength
+2. Join Bodybuilding Competiiton
+3. Reach 210lbs.
+**Pain Points:**
+1. Doesn’t have a consistent workout split (does random workouts)
+2. Doesn’t track macros 
+3. Not familiar with supplements
 
 ---
 
