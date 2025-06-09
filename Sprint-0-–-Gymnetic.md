@@ -27,6 +27,7 @@
 **Weight:** 135lbs  
 **Occupation:** Full time student & part-time bookkeeper  
 **Experience:** Beginner - only familiar with at home bodyweight workouts  
+  
 **Goals:**
 1. Build Lean Muscle Mass
 2. Learn How to Weightlift
@@ -45,6 +46,7 @@
 **Weight:** 178lbs  
 **Occupation:** Retail Sales Associate  
 **Experience:** Intermediate - Lifts often but doesn’t keep track of his nutrition & weight in the gym  
+  
 **Goals:**
 1. Build Muscle Mass & Strength
 2. Join Bodybuilding Competiiton
