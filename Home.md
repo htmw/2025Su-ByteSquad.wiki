@@ -17,6 +17,14 @@ Built with React, Java Spring Boot, and MySQL — Gymnetic is a scalable web app
 
 ![Samiha picture](https://github.com/user-attachments/assets/4aac9b3d-f264-4610-889a-76c20befc6fa)
 *<small>Samiha Shareef</small>*
+![Jia wiki pic](https://github.com/user-attachments/assets/7e5d2930-09c2-4b3f-bd7d-d59342d84b68)
+*<small>Jia Lau</small>*
+![Adam wiki pic](https://github.com/user-attachments/assets/c3dcf905-6807-4c52-81cb-f0adb71f31e8)
+*<small>Adam Miftahelidrissi</small>*
+![Diya wiki pic](https://github.com/user-attachments/assets/ce2612f3-07ec-4cf9-ac94-a01683127194)
+*<small>Diya Ashish Patel</small>*
+![Marlen wiki pic](https://github.com/user-attachments/assets/233275b7-ad3d-4d92-a589-3c879701559a)
+*<small>Marlen Cuevas Duarte</small>*
 
 ## 🚀 Wiki Pages Overview  
 
