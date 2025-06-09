@@ -13,7 +13,7 @@ Built with React, Java Spring Boot, and MySQL — Gymnetic is a scalable web app
 
 ---
 
-## 👤 Team Members
+## 👤 Meet The Team!
 
 <table>
   <tr>
