@@ -31,6 +31,7 @@
 1. Build Lean Muscle Mass
 2. Learn How to Weightlift
 3. Eat Consistent & Healthy Meals  
+  
 **Pain Points:**
 1. Inexperienced with the gym
 2. Struggles with consistency
@@ -48,6 +49,7 @@
 1. Build Muscle Mass & Strength
 2. Join Bodybuilding Competiiton
 3. Reach 210lbs  
+  
 **Pain Points:**
 1. Doesn’t have a consistent workout split (does random workouts)
 2. Doesn’t track macros 
