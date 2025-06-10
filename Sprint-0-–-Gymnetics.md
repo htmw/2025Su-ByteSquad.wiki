@@ -131,10 +131,10 @@ The MVP version of Gymnetics offers:
 
 ## 📂 Sprint 0 Deliverables
 
-- 📄 Presentation Slides (PPT) – **[Link to be added]**  
-- 📄 Presentation PDF – **[Link to be added]**  
-- 🎞️ YouTube Video Link – **[Link to be added]**  
-- 🎥 MP4 Video File – **[Link to be added]**  
+- 📄 Presentation Slides (PPT) – [Sprint 0.pptx](https://github.com/user-attachments/files/20681440/Sprint.0.pptx)
+- 📄 Presentation PDF – [Sprint 0.pdf](https://github.com/user-attachments/files/20681445/Sprint.0.pdf)
+- 🎞️ YouTube Video Link – (https://youtu.be/vF2XdLzFows)  
+- 🎥 MP4 Video File –  
 - 🔁 Retrospective Video – **[Link to be added]**  
 - 🗂️ Sprint Planning Recording – **[Link to be added]**
 
