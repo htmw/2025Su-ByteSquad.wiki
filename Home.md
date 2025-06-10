@@ -1,4 +1,4 @@
-# 🏠 Byte Squad Wiki – GYMNETIC 💪  
+# 🏠 Byte Squad Wiki – GYMNETICS 💪  
 **Pace University | CS691 Capstone – Summer 2025**  
 Instructor: Prof. Henry Wong  
 
@@ -7,7 +7,7 @@ Instructor: Prof. Henry Wong
 ---
 
 ## 📘 About the Project  
-**Gymnetic** is a fitness-focused web application designed to simplify workout planning and supplement selection.  
+**Gymnetics** is a fitness-focused web application designed to simplify workout planning and supplement selection.  
 The platform combines personalized trainer-backed supplement recommendations with a clean e-commerce experience.  
 Built with React, Java Spring Boot, and MySQL — Gymnetic is a scalable web app built with performance, personalization, and user accessibility in mind.
 
@@ -45,7 +45,7 @@ Built with React, Java Spring Boot, and MySQL — Gymnetic is a scalable web app
 
 | 🧾 Sprint | 📄 Description | 🔗 Link |
 |----------|----------------|--------|
-| ✅ Sprint 0 | MVP, Personas, Problem Statement, Setup | [Sprint 0 – Gymnetic](./Sprint-0---Gymnetic.md) |
+| ✅ Sprint 0 | MVP, Personas, Problem Statement, Setup | [Sprint 0 – Gymnetics](./Sprint-0---Gymnetics.md) |
 | 🔧 Sprint 1 | Core functionality, trainer dashboard | _Coming soon_ |
 | 💻 Sprint 2 | AI logic, testing, tech paper, final MVP | _Coming soon_ |
 
@@ -90,7 +90,7 @@ The team held three official planning sessions before submitting Sprint 0:
 
 **📅 May 27, 2025**  
 - Finalized team name: *Byte Squad*  
-- Chose project topic: *Gymnetic*  
+- Chose project topic: *Gymnetics*  
 - Assigned wiki and PPT sections  
 - Shared GitHub info and submitted team email to instructor
 
