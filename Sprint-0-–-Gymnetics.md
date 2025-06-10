@@ -1,4 +1,4 @@
-# 🏋️ Gymnetic – Sprint 0 Wiki
+# 🏋️ Gymnetics – Sprint 0 Wiki
 
 **Team:** Byte Squad  
 **Capstone Course:** CS691 – Summer 2025  
@@ -8,13 +8,13 @@
 
 ## 📄 Project Description
 
-**Gymnetic** is a web-based fitness support app that helps users find the right supplements based on their physical attributes and goals. It combines trainer-backed recommendations with an e-commerce platform, offering a simple, intelligent way to improve workout routines.
+**Gymnetics** is a web-based fitness support app that helps users find the right supplements based on their physical attributes and goals. It combines trainer-backed recommendations with an e-commerce platform, offering a simple, intelligent way to improve workout routines.
 
 ---
 
 ## 🎯 Problem Statement
 
-Starting the gym without any guidance can be daunting, especially for beginners who feel overwhelmed by the amount of information and factors involved in fitness and nutrition. This confusion often leads to frustration and is one of the main reasons many people quit shortly after starting their fitness journey. With **Gymnetic**, we aim to solve this problem by using AI to analyze personal information such as age, height, weight, and more—to recommend the most suitable supplements from our store. This allows customers to focus on their workouts without having to worry about which supplements they need to reach their goals.
+Starting the gym without any guidance can be daunting, especially for beginners who feel overwhelmed by the amount of information and factors involved in fitness and nutrition. This confusion often leads to frustration and is one of the main reasons many people quit shortly after starting their fitness journey. With **Gymnetics**, we aim to solve this problem by using AI to analyze personal information such as age, height, weight, and more—to recommend the most suitable supplements from our store. This allows customers to focus on their workouts without having to worry about which supplements they need to reach their goals.
 
 ---
 
@@ -76,7 +76,7 @@ A basic ML model (Decision Tree) will suggest supplements based on user metrics 
 
 ## 🌟 MVP – Minimum Viable Product
 
-The MVP version of Gymnetic offers:
+The MVP version of Gymnetics offers:
 1. 👤 **User Registration/Login**  
 2. 🧴 **View Supplements**  
 3. 🛒 **Add to Cart**  
