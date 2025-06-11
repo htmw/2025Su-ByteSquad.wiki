@@ -38,6 +38,9 @@ Starting the gym without any guidance can be daunting, especially for beginners 
 2. Struggles with consistency
 3. Not knowledgeable about eating healthy balanced meals.
 
+---
+
+
 ### Persona 2
 
 **Name:** James Brown  
