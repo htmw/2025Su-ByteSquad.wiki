@@ -20,7 +20,7 @@ Starting the gym without any guidance can be daunting, especially for beginners 
 
 ## 👥 Personas
 
-### Persona 1
+### Persona 1 
 **Name:** Maria Castro  
 **Age:** 20 years old  
 **Height:** 5’5”  
@@ -37,8 +37,6 @@ Starting the gym without any guidance can be daunting, especially for beginners 
 1. Inexperienced with the gym
 2. Struggles with consistency
 3. Not knowledgeable about eating healthy balanced meals.
-
----
 
 
 ### Persona 2
