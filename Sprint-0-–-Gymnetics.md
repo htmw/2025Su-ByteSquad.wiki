@@ -133,8 +133,7 @@ The MVP version of Gymnetics offers:
 
 - 📄 Presentation Slides (PPT) – [Sprint 0.pptx](https://github.com/user-attachments/files/20681440/Sprint.0.pptx)
 - 📄 Presentation PDF – [Sprint 0.pdf](https://github.com/user-attachments/files/20681445/Sprint.0.pdf)
-- 🎞️ YouTube Video Link – (https://youtu.be/vF2XdLzFows)  
-- 🎥 MP4 Video File –  
+- 🎞️ YouTube Video Link – (https://youtu.be/vF2XdLzFows)   
 - 🔁 Retrospective Video – **[Link to be added]**  
 - 🗂️ Sprint Planning Recording – **[Link to be added]**
 
