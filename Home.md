@@ -1,17 +1,12 @@
-# 🏠 Byte Squad Wiki – GYMNETICS 💪  
-**Pace University | CS691 Capstone – Summer 2025**  
-Instructor: Prof. Henry Wong  
+# 💪 Gymnetics - Your Fitness & Supplement Solution
 
-> _"Train Smart. Shop Smart."_  
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/htmw/2025Su-ByteSquad)
+[![Tech Stack](https://img.shields.io/badge/Tech%20Stack-React,%20Spring%20Boot,%20MySQL-orange)](https://github.com/htmw/2025Su-ByteSquad)
 
----
+## 🏋️‍♂️ Project Overview
 
-## 📘 About the Project  
-**Gymnetics** is a fitness-focused web application designed to simplify workout planning and supplement selection.  
-The platform combines personalized trainer-backed supplement recommendations with a clean e-commerce experience.  
-Built with React, Java Spring Boot, and MySQL — Gymnetic is a scalable web app built with performance, personalization, and user accessibility in mind.
+Gymnetics is a cutting-edge fitness platform that revolutionizes workout planning and supplement selection. Our mission is to empower users with personalized training programs and intelligent supplement recommendations, all wrapped in a seamless e-commerce experience.
 
----
 
 ## 👤 Meet The Team!
 
@@ -41,78 +36,132 @@ Built with React, Java Spring Boot, and MySQL — Gymnetic is a scalable web app
 </table>
 
 
-## 🚀 Wiki Pages Overview  
 
-| 🧾 Sprint | 📄 Description | 🔗 Link |
-|----------|----------------|--------|
-| ✅ Sprint 0 | MVP, Personas, Problem Statement, Setup | [Sprint 0 – Gymnetics](./Sprint-0---Gymnetics.md) |
-| 🔧 Sprint 1 | Core functionality, trainer dashboard | _Coming soon_ |
-| 💻 Sprint 2 | AI logic, testing, tech paper, final MVP | _Coming soon_ |
+## 📋 Table of Contents
+
+- [Project Overview](#-project-overview)
+- [Team](#-team)
+- [Sprint Timeline](#-sprint-timeline)
+- [Tech Stack](#-tech-stack)
+- [Development Tools](#-development-tools)
+- [Getting Started](#-getting-started)
+- [Project Artifacts](#-project-artifacts)
+- [Team Responsibilities](#-team-responsibilities)
+- [Sprint Planning](#-sprint-planning)
+- [Current Status](#-current-status)
+
+## 💪 Core Features
+
+- Personalized workout planning
+- AI-powered supplement recommendations
+- Role-based access control
+- Clean e-commerce interface
+- Progress tracking & analytics
+
+## 🛠 Tech Stack
+
+### Frontend
+- React.js with TypeScript
+- Material-UI
+- Redux
+- Axios
+
+### Backend
+- Spring Boot
+- Spring Security
+- JPA/Hibernate
+- RESTful API
+
+### Database
+- MySQL
+- Docker
+- AWS
+
+## 🔧 Development Tools
+
+- VScode
+- GitHub
+- Zoom
+- YouTube
+- AWS
+
+## 📁 Project Artifacts
+
+- [GitHub Repository](https://github.com/htmw/2025Su-ByteSquad)
+- [Sprint 0 Documentation](https://github.com/htmw/2025Su-ByteSquad/wiki/Sprint-0---Gymnetics)
+- [Videos](https://github.com/htmw/2025Su-ByteSquad/tree/main/videos)
+- [Presentations](https://github.com/htmw/2025Su-ByteSquad/tree/main/presentations)
+
+## 📋 Team Responsibilities
+
+- **ST1**: Project Lead & Frontend
+- **ST2**: AI & Future Planning
+- **ST3**: UX & Tech Stack
+- **ST4**: Backend & Planning
+- **ST5**: User Analysis & Testing
+
+## 📅 Sprint Timeline
+
+### Sprint 0 (Completed: May 27 - June 5, 2025)
+- Project Setup
+- MVP Definition
+- Team Roles
+- Initial Planning
+- Basic API
+
+### Sprint 1 (In Progress: June 6 - June 19, 2025)
+- Core Features
+- Trainer Dashboard
+- Role Implementation
+- Basic API Endpoints
+
+### Sprint 2 (Planned: June 20 - July 3, 2025)
+- AI Integration
+- Advanced Features
+- Testing
+- Final MVP
+
+## 📈 Sprint Status Updates
+
+📅 **Current Sprint (June 6 - June 19, 2025)**
+✅ Sprint 0: Completed
+🛠 Sprint 1: 50% Complete
+🎯 Sprint 2: Planning Phase
+
+## Getting Started
+
+### Prerequisites
+
+- Java 17+
+- Node.js 18+
+- MySQL 8.0+
+- Docker & Docker Compose
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/htmw/2025Su-ByteSquad.git
+```
+
+2. Start the application:
+```bash
+./start.sh
+```
+
+## Contributing
+
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to the branch
+5. Create a Pull Request
+
+## License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
 
 ---
 
-## ⚙️ Tech Stack & Tools
+Built with passion by Byte Squad | CS691 | Summer 2025
 
-- **Frontend:** React.js  
-- **Backend:** Java (Spring Boot + Maven)  
-- **Database:** MySQL  
-- **Development Tools:**  
-  - IntelliJ IDEA (IDE)  
-  - GitHub (version control)  
-  - Zoom (team meetings)  
-  - YouTube (presentations)  
-  - AWS (cloud hosting)  
-  - Docker (backend + database containerization in progress)
-
----
-
-## 🔗 Repository
-
-📂 [View GitHub Repository](https://github.com/htmw/2025Su-ByteSquad)
-
-All project deliverables, presentations, planning documents, and technical artifacts are hosted here.
-
----
-
-## 🧑‍💻 Team Members & Responsibilities
-
-- **Diya Patel** – MVP definition, Sprint 0 wiki lead, final markdown integration  
-- **Jia** – Project overview, AI module planning and future implementation  
-- **Marlen** – Personas creation, technology stack summary  
-- **Adam** – Timeline creation, meeting coordination, sprint planning structure  
-- **Samiha** – Target demographics and user benefits analysis  
-
----
-
-## 🛠 Sprint Planning Summary
-
-The team held three official planning sessions before submitting Sprint 0:
-
-**📅 May 27, 2025**  
-- Finalized team name: *Byte Squad*  
-- Chose project topic: *Gymnetics*  
-- Assigned wiki and PPT sections  
-- Shared GitHub info and submitted team email to instructor
-
-**📅 June 5, 2025**  
-- Reviewed wiki and presentation drafts over Zoom  
-- Provided peer feedback and ensured consistency  
-- Finalized checklist for Sprint 0 submission
-
-**📅 June 9, 2025 (Planned)**  
-- Record final presentation video  
-- Finalize slide formatting, fonts, and content  
-- Verify wiki links and GitHub uploads before submission
-
----
-
-## 📆 Sprint Status Updates
-
-- ✅ **Sprint 0:** MVP scoped, GitHub initialized, roles assigned  
-- 🛠 **Sprint 1:** In progress — Docker setup and trainer module started  
-- 🎯 **Sprint 2:** Goal — AI module integration + final MVP testing
-
----
-
-> _Wiki maintained collaboratively by Byte Squad | CS691 | Summer 2025_  
-> Fueled by clean code, caffeine, and calendar reminders ☕💻✅
