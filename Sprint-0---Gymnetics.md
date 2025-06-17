@@ -114,7 +114,7 @@ The MVP version of Gymnetics offers:
 
 ## 🔁 Retrospectives
 
-[Sprint 0 Retrospective ](https://youtu.be/OFbmCCuE8hs)
+* [Sprint 0 Retrospective ](https://youtu.be/OFbmCCuE8hs)
 
 ---
 
