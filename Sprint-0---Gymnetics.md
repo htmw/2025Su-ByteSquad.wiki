@@ -112,21 +112,9 @@ The MVP version of Gymnetics offers:
 
 ---
 
-## 🔁 Sprint 0 Retrospective
+## 🔁 Retrospectives
 
-**What went well:**
-- Team met early and regularly  
-- MVP finalized quickly  
-- Clear task division
-
-**What can be improved:**
-- Better internal deadlines  
-
-
-**Action Steps:**
-- Weekly reviewer assignments  
-- Use GitHub issues for small tasks  
-- Practice Git pushes locally
+[Sprint 0 Retrospective ](https://youtu.be/OFbmCCuE8hs)
 
 ---
 
