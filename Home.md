@@ -89,8 +89,14 @@ Gymnetics is a cutting-edge fitness platform that revolutionizes workout plannin
 
 - [GitHub Repository](https://github.com/htmw/2025Su-ByteSquad)
 - [Sprint 0 Documentation](https://github.com/htmw/2025Su-ByteSquad/wiki/Sprint-0---Gymnetics)
-- [Videos](https://github.com/htmw/2025Su-ByteSquad/tree/main/videos)
-- [Presentations](https://github.com/htmw/2025Su-ByteSquad/tree/main/presentations)
+
+
+## 📂 Sprint 0 Deliverables
+
+- 📄 Presentation Slides (PPT) – [Sprint 0.pptx](https://github.com/user-attachments/files/20681440/Sprint.0.pptx)
+- 📄 Presentation PDF – [Sprint 0.pdf](https://github.com/user-attachments/files/20681445/Sprint.0.pdf)
+- 🎞️ YouTube Video Link – https://youtu.be/vF2XdLzFows   
+
 
 ## 📋 Team Responsibilities
 
