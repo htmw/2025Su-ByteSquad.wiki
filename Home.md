@@ -120,6 +120,7 @@ Gymnetics is a cutting-edge fitness platform that revolutionizes workout plannin
 - Trainer Dashboard
 - Role Implementation
 - Basic API Endpoints
+[Sprint 1 Planning](https://youtu.be/0gHu5uCiG6M)
 
 ### Sprint 2 (Planned: June 20 - July 3, 2025)
 - AI Integration
