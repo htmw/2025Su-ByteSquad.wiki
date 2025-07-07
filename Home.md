@@ -183,9 +183,9 @@ _TBD_
 
 ## Test Cases
 
-Sprint 1 Test Cases as PDF | Sprint 1 Test Cases as Excel
-Sprint 2 pt.1 Test Cases as PDF | Sprint 2 pt.1 Test Cases as Excel
-Sprint 2 pt.2 Test Cases as PDF | Sprint 2 pt.2 Test Cases as Excel
+* [📄 Sprint 1 Test Cases (PDF)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/test-cases-sprint1.pdf) | [📊 Sprint 1 Test Cases (Excel)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/test-cases-sprint1.xlsx)
+* Sprint 2 pt.1 Test Cases as PDF | Sprint 2 pt.1 Test Cases as Excel
+* Sprint 2 pt.2 Test Cases as PDF | Sprint 2 pt.2 Test Cases as Excel
 
 
 ---
