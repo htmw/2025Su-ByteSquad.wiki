@@ -152,8 +152,6 @@ _TBD_
 
 ### Personas
 
-## 👤 Product Personas
-
 <table>
   <tr>
     <td>
