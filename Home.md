@@ -154,9 +154,22 @@ _TBD_
 
 ## 👤 Product Personas
 
-* [![Persona 1](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png)
-* [![Persona 2](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png)
-
+<table>
+  <tr>
+    <td>
+      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png" width="300"/>
+      </a>
+      <p align="center"><b>Maria</b></p>
+    </td>
+    <td>
+      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png" target="_blank">
+        <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png" width="300"/>
+      </a>
+      <p align="center"><b>James</b></p>
+    </td>
+  </tr>
+</table>
 
 
 ---
