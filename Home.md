@@ -106,8 +106,8 @@ _TBD_
 
 ### Sprint 0 
 
-* [📄Sprint 0 Presentation Slides (PPT)]([Sprint 0.pptx](https://github.com/user-attachments/files/20681440/Sprint.0.pptx))
-* [📄Sprint 0 Presentation PDF ](Sprint 0.pdf](https://github.com/user-attachments/files/20681445/Sprint.0.pdf))
+*[📄Sprint 0 Presentation Slides (PPT)]((https://github.com/user-attachments/files/20681440/Sprint.0.pptx))
+* [📄Sprint 0 Presentation PDF]((https://github.com/user-attachments/files/20681445/Sprint.0.pdf))
 * [🎞️ Sprint 0 Link](https://youtu.be/vF2XdLzFows)
 * [🎞️ Sprint 0 Retrospective Link](https://youtu.be/OFbmCCuE8hs) - 
 
