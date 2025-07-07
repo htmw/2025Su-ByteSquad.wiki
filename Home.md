@@ -60,22 +60,22 @@ Gymnetics is a cutting-edge fitness platform that revolutionizes workout plannin
 
 ## 🛠 Tech Stack
 
-### Frontend
-- React.js with TypeScript
-- Material-UI
-- Redux
-- Axios
+### 📦 Languages and Tools
 
-### Backend
-- Spring Boot
-- Spring Security
-- JPA/Hibernate
-- RESTful API
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="50" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" alt="Material UI" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt="Redux" width="50"/>
+  <img src="https://avatars.githubusercontent.com/u/32372333?s=200&v=4" alt="Axios" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="50"/>
+</p>
 
-### Database
-- MySQL
-- Docker
-- AWS
+> Icons via [devicon.dev](https://devicon.dev)
+
 
 ## 🔧 Development Tools
 
