@@ -148,8 +148,6 @@ _TBD_
 
 ## Diagrams
 
-* ## 🗺️ Diagrams
-
 * [ER Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/er-diagram.png)
 * [State Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/state-diagram.png)
 * [Class Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/class-diagram.png)
