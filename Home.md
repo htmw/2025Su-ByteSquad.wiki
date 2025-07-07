@@ -1,14 +1,16 @@
-# 💪 Gymnetics - Your Fitness & Supplement Solution
+# 💪 Gymnetics – Pace University Capstone Project
 
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/htmw/2025Su-ByteSquad)
-[![Tech Stack](https://img.shields.io/badge/Tech%20Stack-React,%20Spring%20Boot,%20MySQL-orange)](https://github.com/htmw/2025Su-ByteSquad)
 
-## 🏋️‍♂️ Project Overview
+---
 
-Gymnetics is a cutting-edge fitness platform that revolutionizes workout planning and supplement selection. Our mission is to empower users with personalized training programs and intelligent supplement recommendations, all wrapped in a seamless e-commerce experience.
+## 🧠 Project Description
 
+The Gymnetics web application is a smart  supplement, nutrition, and fitness planning platform that generates AI-powered supplement recommendations and workout routines tailored to each user’s goals, body metrics, and experience level. Unlike generic fitness programs or manual research, our application delivers customized plans instantly, helping users achieve results faster and more efficiently.
 
-## 👤 Meet The Team!
+---
+
+## 👥 Team Byte Squad Members
 
 <table>
   <tr>
@@ -35,30 +37,7 @@ Gymnetics is a cutting-edge fitness platform that revolutionizes workout plannin
   </tr>
 </table>
 
-
-
-## 📋 Table of Contents
-
-- [Project Overview](#-project-overview)
-- [Team](#-team)
-- [Sprint Timeline](#-sprint-timeline)
-- [Tech Stack](#-tech-stack)
-- [Development Tools](#-development-tools)
-- [Getting Started](#-getting-started)
-- [Project Artifacts](#-project-artifacts)
-- [Team Responsibilities](#-team-responsibilities)
-- [Sprint Planning](#-sprint-planning)
-- [Current Status](#-current-status)
-
-## 💪 Core Features
-
-- Personalized workout planning
-- AI-powered supplement recommendations
-- Role-based access control
-- Clean e-commerce interface
-- Progress tracking & analytics
-
-## 🛠 Tech Stack
+---
 
 ### 📦 Languages and Tools
 
@@ -88,99 +67,114 @@ Gymnetics is a cutting-edge fitness platform that revolutionizes workout plannin
 
 > Icons via [devicon.dev](https://devicon.dev), and public CDNs.
 
+---
 
-## 🔧 Development Tools
+## 📦Gymnetics Final Artifacts
 
-- VScode
-- GitHub
-- Zoom
-- YouTube
-- AWS
+_TBD_
 
-## 📁 Project Artifacts
+## 🎥 Final MVP Demo
 
-- [GitHub Repository](https://github.com/htmw/2025Su-ByteSquad)
-- [Sprint 0 Documentation](https://github.com/htmw/2025Su-ByteSquad/wiki/Sprint-0---Gymnetics)
+_TBD_
+ ---
 
+## 📘 Application Manuals
 
-## 📂 Sprint 0 Deliverables
-
-- 📄 Presentation Slides (PPT) – [Sprint 0.pptx](https://github.com/user-attachments/files/20681440/Sprint.0.pptx)
-- 📄 Presentation PDF – [Sprint 0.pdf](https://github.com/user-attachments/files/20681445/Sprint.0.pdf)
-- 🎞️ YouTube Video Link – https://youtu.be/vF2XdLzFows   
+### 🧑‍💻 User Manual  
 
 
-## 📋 Team Responsibilities
+### ⚙️ Deployment Manual  
+_TBD_
 
-- **ST1**: Project Lead & Frontend
-- **ST2**: AI & Future Planning
-- **ST3**: UX & Tech Stack
-- **ST4**: Backend & Planning
-- **ST5**: User Analysis & Testing
+---
 
-## 📅 Sprint Timeline
+## 🔌 API Documentation  
+_TBD_
 
-### Sprint 0 (Completed: May 27 - June 5, 2025)
-- Project Setup
-- MVP Definition
-- Team Roles
-- Initial Planning
-- Basic API
+---
 
-### Sprint 1 (In Progress: June 6 - June 19, 2025)
-- Core Features
-- Trainer Dashboard
-- Role Implementation
-- Basic API Endpoints
-- [Sprint 1 Planning](https://youtu.be/0gHu5uCiG6M)
+## 📄 Technical Paper  
+_TBD_
 
-### Sprint 2 (Planned: June 20 - July 3, 2025)
-- AI Integration
-- Advanced Features
-- Testing
-- Final MVP
+---
 
-## 📈 Sprint Status Updates
+## 📋 CS691 - Summer 2025 Deliverables                                                   
 
-📅 **Current Sprint (June 6 - June 19, 2025)**
-✅ Sprint 0: Completed
-🛠 Sprint 1: 50% Complete
-🎯 Sprint 2: Planning Phase
+---
 
-## Getting Started
+##  Sprint Presentations
 
-### Prerequisites
+###Sprint 0 
 
-- Java 17+
-- Node.js 18+
-- MySQL 8.0+
-- Docker & Docker Compose
+* 📄Sprint 0 Presentation Slides (PPT) – [Sprint 0.pptx](https://github.com/user-attachments/files/20681440/Sprint.0.pptx)
+* 📄Sprint 0 Presentation PDF – [Sprint 0.pdf](https://github.com/user-attachments/files/20681445/Sprint.0.pdf)
+* 🎞️ Sprint 0 YouTube Video Link – https://youtu.be/vF2XdLzFows
+* Sprint 0 Retrospective Link - 
 
-### Installation
+### Sprint 1
+* 📄 Sprint 1 Presentation Slides (PPT) – 
+* 📄 Sprint 1 Presentation PDF – 
+* 🎞️ Sprint 1 YouTube Video Link –
+* Sprint 1 Retrospective - 
+* Sprint 1 Planning - 
 
-1. Clone the repository:
-```bash
-git clone https://github.com/htmw/2025Su-ByteSquad.git
-```
+### Sprint 2 part 1
+* 📄 Sprint 2 pt. 1 Presentation Slides (PPT) – 
+* 📄 Sprint 2 pt. 1 Presentation PDF – 
+* 🎞️ Sprint 2 pt. 1 YouTube Video Link –
+* Sprint 2 pt. 1 Retrospective - 
+* Sprint 2 pt. 1 Planning - 
 
-2. Start the application:
-```bash
-./start.sh
-```
+### Sprint 2 part 2
+* 📄 Sprint 2 pt. 2Presentation Slides (PPT) – 
+* 📄 Sprint 2 pt. 2 Presentation PDF – 
+* 🎞️ Sprint 2 pt. 2 YouTube Video Link –
+* Sprint 2 pt. 2 Retrospective - 
+* Sprint 2 pt. 2 Planning - 
+ 
+---
 
-## Contributing
+## Sprint Burndown Charts and Completed Tasks
 
-1. Fork the repository
-2. Create your feature branch
-3. Commit your changes
-4. Push to the branch
-5. Create a Pull Request
 
-## License
+---
+## Team Working Agreement
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+
+---
+
+## Diagrams
+
+
+---
+
+## Additional Project Artifacts
+
+### Personas
+
+Persona 1
+[![Maria Persona](documents/persona-maria.png)](documents/persona-maria.png)
+Persona 2 
+[![James Persona](documents/persona-james.png)](documents/persona-james.png)
+
+
+---
+
+## User Stories w/ Acceptance Criteria
+
+Sprint 1 User Stories w/ Acceptance Criteria as PDF | Sprint 1 User Stories w/ Acceptance Criteria as Excel
+Sprint 2 pt.1 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.1 User Stories w/ Acceptance Criteria as Excel
+Sprint 2 pt.2 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.2 User Stories w/ Acceptance Criteria as Excel
+
+---
+
+## Test Cases
+
+Sprint 1 Test Cases as PDF | Sprint 1 Test Cases as Excel
+Sprint 2 pt.1 Test Cases as PDF | Sprint 2 pt.1 Test Cases as Excel
+Sprint 2 pt.2 Test Cases as PDF | Sprint 2 pt.2 Test Cases as Excel
+
 
 ---
 
 Built with passion by Byte Squad | CS691 | Summer 2025
-
