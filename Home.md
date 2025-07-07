@@ -104,7 +104,7 @@ _TBD_
 
 ##  Sprint Presentations
 
-###Sprint 0 
+### Sprint 0 
 
 * 📄Sprint 0 Presentation Slides (PPT) – [Sprint 0.pptx](https://github.com/user-attachments/files/20681440/Sprint.0.pptx)
 * 📄Sprint 0 Presentation PDF – [Sprint 0.pdf](https://github.com/user-attachments/files/20681445/Sprint.0.pdf)
