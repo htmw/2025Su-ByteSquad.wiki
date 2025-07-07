@@ -116,7 +116,7 @@ _TBD_
 * 📄 Sprint 1 Presentation PDF – 
 * 🎞️ Sprint 1 YouTube Video Link –
 * Sprint 1 Retrospective - 
-* Sprint 1 Planning - 
+* [Sprint 1 Planning](https://youtu.be/0gHu5uCiG6M) 
 
 ### Sprint 2 part 1
 * 📄 Sprint 2 pt. 1 Presentation Slides (PPT) – 
