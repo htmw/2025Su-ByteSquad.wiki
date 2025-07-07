@@ -76,7 +76,7 @@ _TBD_
 ## 🎥 Final MVP Demo
 
 _TBD_
- ---
+
 
 ## 📘 Application Manuals
 
@@ -152,19 +152,17 @@ _TBD_
 
 ### Personas
 
-Persona 1
-[![Maria Persona](documents/persona-maria.png)](documents/persona-maria.png)
-Persona 2 
-[![James Persona](documents/persona-james.png)](documents/persona-james.png)
+* [Persona 1]([![Maria Persona](documents/persona-maria.png)](documents/persona-maria.png))
+* [Persona 2]([![James Persona](documents/persona-james.png)](documents/persona-james.png))
 
 
 ---
 
 ## User Stories w/ Acceptance Criteria
 
-Sprint 1 User Stories w/ Acceptance Criteria as PDF | Sprint 1 User Stories w/ Acceptance Criteria as Excel
-Sprint 2 pt.1 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.1 User Stories w/ Acceptance Criteria as Excel
-Sprint 2 pt.2 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.2 User Stories w/ Acceptance Criteria as Excel
+* Sprint 1 User Stories w/ Acceptance Criteria as PDF | Sprint 1 User Stories w/ Acceptance Criteria as Excel
+* Sprint 2 pt.1 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.1 User Stories w/ Acceptance Criteria as Excel
+* Sprint 2 pt.2 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.2 User Stories w/ Acceptance Criteria as Excel
 
 ---
 
