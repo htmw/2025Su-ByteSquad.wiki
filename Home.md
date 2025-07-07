@@ -140,6 +140,7 @@ _TBD_
 ---
 ## Team Working Agreement
 
+* [📄 Working Agreement (PDF)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/working-agreement.pdf)
 
 ---
 
