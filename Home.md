@@ -39,7 +39,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ---
 
-### 📦 Languages and Tools
+## 📦 Languages and Tools
 
 <!-- Frontend -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" title="React"/>
