@@ -149,6 +149,10 @@ _TBD_
 * [ER Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/er-diagram.png)
 * [State Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/state-diagram.png)
 * [Class Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/class-diagram.png)
+* [Sequence Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/sequence-diagram.png)
+* [Context Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/context-diagram.png)
+* [Architecture Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/architecture-diagram.png)
+
 
 
 ---
