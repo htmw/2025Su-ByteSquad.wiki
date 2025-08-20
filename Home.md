@@ -54,7 +54,6 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/deepseek-social-preview.png" width="40" title="Deep Seek API"/>
 
 <!-- DevOps -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" title="Docker"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="40" title="AWS"/>
 
 <!-- Stripe (Custom Link) -->
