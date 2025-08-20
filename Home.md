@@ -102,50 +102,46 @@ _TBD_
 ##  Sprint Presentations
 
 ### Sprint 0 
-
-* [📄 Sprint 0 Presentation Slides (PPT)](https://github.com/user-attachments/files/20681440/Sprint.0.pptx)
-* [📄 Sprint 0 Presentation PDF](https://github.com/user-attachments/files/20681445/Sprint.0.pdf)
-* [🎞️ Sprint 0 Presentation Link](https://youtu.be/vF2XdLzFows)
-* [🎞️ Sprint 0 Retrospective Link](https://youtu.be/OFbmCCuE8hs) 
+* <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681440%2FSprint.0.pptx" target="_blank" rel="noopener">📄 Sprint 0 Presentation Slides (PPT)</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681445%2FSprint.0.pdf" target="_blank" rel="noopener">📄 Sprint 0 Presentation PDF</a>
+* <a href="https://youtu.be/vF2XdLzFows" target="_blank" rel="noopener">🎞️ Sprint 0 Presentation Link</a>
+* <a href="https://youtu.be/OFbmCCuE8hs" target="_blank" rel="noopener">🎞️ Sprint 0 Retrospective Link</a>
 
 ### Sprint 1
-* [Sprint 1 Presentation Slides (PPT)](https://github.com/user-attachments/files/21173971/Presentation.Sprint.1.pptx)
-* [Sprint 1 Presentation PDF](https://github.com/user-attachments/files/21173969/Presentation.Sprint.1.pdf)
-* [Sprint 1 YouTube Video Link](https://www.youtube.com/watch?v=Jy9AqGiXOtw)
-* [Sprint 1 Retrospective Link](https://www.youtube.com/watch?v=P07iDNSKf5Y)
-* [Sprint 1 Planning](https://youtu.be/0gHu5uCiG6M) 
+* <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F21173971%2FPresentation.Sprint.1.pptx" target="_blank" rel="noopener">Sprint 1 Presentation Slides (PPT)</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F21173969%2FPresentation.Sprint.1.pdf" target="_blank" rel="noopener">Sprint 1 Presentation PDF</a>
+* <a href="https://www.youtube.com/watch?v=Jy9AqGiXOtw" target="_blank" rel="noopener">Sprint 1 YouTube Video Link</a>
+* <a href="https://www.youtube.com/watch?v=P07iDNSKf5Y" target="_blank" rel="noopener">Sprint 1 Retrospective Link</a>
+* <a href="https://youtu.be/0gHu5uCiG6M" target="_blank" rel="noopener">Sprint 1 Planning</a>
 
 ### Sprint 2
-* Sprint 2 Presentation Slides (PPT) – 
-* Sprint 2 Presentation PDF – 
-* Sprint 2 YouTube Video Link –
-* Sprint 2 Retrospective - 
-* [Sprint 2 Planning](https://youtu.be/9Q-v_XbPw5w)
- 
+* <a href="https://view.officeapps.live.com/op/view.aspx?src=PUT-ENCODED-URL-TO-YOUR-SPRINT-2-PPTX" target="_blank" rel="noopener">Sprint 2 Presentation Slides (PPT)</a> – 
+* <a href="https://docs.google.com/gview?embedded=1&url=PUT-ENCODED-URL-TO-YOUR-SPRINT-2-PDF" target="_blank" rel="noopener">Sprint 2 Presentation PDF</a> – 
+* Sprint 2 YouTube Video Link – 
+* Sprint 2 Retrospective – 
+* <a href="https://youtu.be/9Q-v_XbPw5w" target="_blank" rel="noopener">Sprint 2 Planning</a>
+
 ---
 
 ## Sprint Burndown Charts and Completed Tasks
 
-* [📊 Sprint 1 Burndown Chart (PNG)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/burndown-sprint1.png) | [✅ Sprint 1 Completed Tasks (PNG)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/completed-tasks-sprint1.png)
-
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/burndown-sprint1.png" target="_blank" rel="noopener">📊 Sprint 1 Burndown Chart (PNG)</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/completed-tasks-sprint1.png" target="_blank" rel="noopener">✅ Sprint 1 Completed Tasks (PNG)</a>
 
 ---
 ## Team Working Agreement
 
-* [📄 Working Agreement (PDF)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/working-agreement.pdf)
+* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Fworking-agreement.pdf" target="_blank" rel="noopener">📄 Working Agreement (PDF)</a>
 
 ---
 
 ## Diagrams
 
-* [ER Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/er-diagram.png)
-* [State Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/state-diagram.png)
-* [Class Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/class-diagram.png)
-* [Sequence Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/sequence-diagram.png)
-* [Context Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/context-diagram.png)
-* [Architecture Diagram](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/architecture-diagram.png)
-
-
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/er-diagram.png" target="_blank" rel="noopener">ER Diagram</a>
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/state-diagram.png" target="_blank" rel="noopener">State Diagram</a>
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/class-diagram.png" target="_blank" rel="noopener">Class Diagram</a>
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/sequence-diagram.png" target="_blank" rel="noopener">Sequence Diagram</a>
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/context-diagram.png" target="_blank" rel="noopener">Context Diagram</a>
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/architecture-diagram.png" target="_blank" rel="noopener">Architecture Diagram</a>
 
 ---
 
@@ -156,13 +152,13 @@ _TBD_
 <table>
   <tr>
     <td>
-      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png" target="_blank">
+      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png" target="_blank" rel="noopener">
         <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png" width="300"/>
       </a>
       <p align="center"><b>Maria</b></p>
     </td>
     <td>
-      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png" target="_blank">
+      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png" target="_blank" rel="noopener">
         <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png" width="300"/>
       </a>
       <p align="center"><b>James</b></p>
@@ -170,20 +166,19 @@ _TBD_
   </tr>
 </table>
 
-
 ---
 
 ## User Stories w/ Acceptance Criteria
 
-* [📄 Sprint 1 User Stories & Acceptance Criteria (PDF)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/user-stories-acceptance-criteria.pdf) | [📊 Sprint 1 User Stories & Acceptance Criteria (Excel)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/user-stories-acceptance-criteria.xlsx)
-* Sprint 2 User Stories w/ Acceptance Criteria as PDF | Sprint 2 User Stories w/ Acceptance Criteria as Excel
+* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Fuser-stories-acceptance-criteria.pdf" target="_blank" rel="noopener">📄 Sprint 1 User Stories & Acceptance Criteria (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Fuser-stories-acceptance-criteria.xlsx" target="_blank" rel="noopener">📊 Sprint 1 User Stories & Acceptance Criteria (Excel)</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=PUT-ENCODED-URL-TO-S2-USER-STORIES-PDF" target="_blank" rel="noopener">Sprint 2 User Stories w/ Acceptance Criteria (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=PUT-ENCODED-URL-TO-S2-USER-STORIES-XLSX" target="_blank" rel="noopener">Sprint 2 User Stories w/ Acceptance Criteria (Excel)</a>
 
 ---
 
 ## Test Cases
 
-* [📄 Sprint 1 Test Cases (PDF)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/test-cases-sprint1.pdf) | [📊 Sprint 1 Test Cases (Excel)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/test-cases-sprint1.xlsx)
-* Sprint 2 Test Cases as PDF | Sprint 2 Test Cases as Excel
+* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Ftest-cases-sprint1.pdf" target="_blank" rel="noopener">📄 Sprint 1 Test Cases (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Ftest-cases-sprint1.xlsx" target="_blank" rel="noopener">📊 Sprint 1 Test Cases (Excel)</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=PUT-ENCODED-URL-TO-S2-TEST-CASES-PDF" target="_blank" rel="noopener">Sprint 2 Test Cases (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=PUT-ENCODED-URL-TO-S2-TEST-CASES-XLSX" target="_blank" rel="noopener">Sprint 2 Test Cases (Excel)</a>
 
 
 ---
