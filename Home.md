@@ -176,16 +176,14 @@ _TBD_
 ## User Stories w/ Acceptance Criteria
 
 * [📄 Sprint 1 User Stories & Acceptance Criteria (PDF)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/user-stories-acceptance-criteria.pdf) | [📊 Sprint 1 User Stories & Acceptance Criteria (Excel)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/user-stories-acceptance-criteria.xlsx)
-* Sprint 2 pt.1 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.1 User Stories w/ Acceptance Criteria as Excel
-* Sprint 2 pt.2 User Stories w/ Acceptance Criteria as PDF | Sprint 2 pt.2 User Stories w/ Acceptance Criteria as Excel
+* Sprint 2 User Stories w/ Acceptance Criteria as PDF | Sprint 2 User Stories w/ Acceptance Criteria as Excel
 
 ---
 
 ## Test Cases
 
 * [📄 Sprint 1 Test Cases (PDF)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/test-cases-sprint1.pdf) | [📊 Sprint 1 Test Cases (Excel)](https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/test-cases-sprint1.xlsx)
-* Sprint 2 pt.1 Test Cases as PDF | Sprint 2 pt.1 Test Cases as Excel
-* Sprint 2 pt.2 Test Cases as PDF | Sprint 2 pt.2 Test Cases as Excel
+* Sprint 2 Test Cases as PDF | Sprint 2 Test Cases as Excel
 
 
 ---
