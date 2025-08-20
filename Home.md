@@ -66,7 +66,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ---
 
-## 📦Gymnetics Final Artifacts
+## 📦 Gymnetics Final Artifacts
 
 _TBD_
 
@@ -103,9 +103,9 @@ _TBD_
 
 ### Sprint 0 
 * <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681440%2FSprint.0.pptx" target="_blank" rel="noopener">📄 Sprint 0 Presentation Slides (PPT)</a>
-* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681445%2FSprint.0.pdf" target="_blank" rel="noopener">📄 Sprint 0 Presentation PDF</a>
-* <a href="https://youtu.be/vF2XdLzFows" target="_blank" rel="noopener">🎞️ Sprint 0 Presentation Link</a>
-* <a href="https://youtu.be/OFbmCCuE8hs" target="_blank" rel="noopener">🎞️ Sprint 0 Retrospective Link</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681445%2FSprint.0.pdf" target="_blank" rel="noopener">Sprint 0 Presentation PDF</a>
+* <a href="https://youtu.be/vF2XdLzFows" target="_blank" rel="noopener">Sprint 0 Presentation Link</a>
+* <a href="https://youtu.be/OFbmCCuE8hs" target="_blank" rel="noopener">Sprint 0 Retrospective Link</a>
 
 ### Sprint 1
 * <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F21173971%2FPresentation.Sprint.1.pptx" target="_blank" rel="noopener">Sprint 1 Presentation Slides (PPT)</a>
@@ -116,7 +116,7 @@ _TBD_
 
 ### Sprint 2
 * <a href="https://view.officeapps.live.com/op/view.aspx?src=PUT-ENCODED-URL-TO-YOUR-SPRINT-2-PPTX" target="_blank" rel="noopener">Sprint 2 Presentation Slides (PPT)</a> – 
-* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fhtmw%2F2025Su-ByteSquad%2Fraw%2Ff08bb7037128353d6ef767a4edf3320aa66ba1f9%2Fdocuments%2FPresentation%20Sprint%202.pdf" target="_blank" rel="noopener">📄 Sprint 2 Presentation (PDF)</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fhtmw%2F2025Su-ByteSquad%2Fraw%2Ff08bb7037128353d6ef767a4edf3320aa66ba1f9%2Fdocuments%2FPresentation%20Sprint%202.pdf" target="_blank" rel="noopener">Sprint 2 Presentation (PDF)</a>
 * Sprint 2 YouTube Video Link – 
 * Sprint 2 Retrospective – 
 * <a href="https://youtu.be/9Q-v_XbPw5w" target="_blank" rel="noopener">Sprint 2 Planning</a>
