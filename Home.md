@@ -116,19 +116,11 @@ _TBD_
 * [🎞️Sprint 1 Retrospective Link](https://www.youtube.com/watch?v=P07iDNSKf5Y)
 * [🎞️Sprint 1 Planning](https://youtu.be/0gHu5uCiG6M) 
 
-### Sprint 2 part 1
-* 📄 Sprint 2 pt. 1 Presentation Slides (PPT) – 
-* 📄 Sprint 2 pt. 1 Presentation PDF – 
-* 🎞️ Sprint 2 pt. 1 YouTube Video Link –
-* Sprint 2 pt. 1 Retrospective - 
-* [🎞️Sprint 2 pt. 1 Planning](https://youtu.be/9Q-v_XbPw5w) 
-
-### Sprint 2 part 2
-* 📄 Sprint 2 pt. 2Presentation Slides (PPT) – 
-* 📄 Sprint 2 pt. 2 Presentation PDF – 
-* 🎞️ Sprint 2 pt. 2 YouTube Video Link –
-* Sprint 2 pt. 2 Retrospective - 
-* Sprint 2 pt. 2 Planning - 
+### Sprint 2
+* 📄 Sprint 2 Presentation Slides (PPT) – 
+* 📄 Sprint 2 Presentation PDF – 
+* 🎞️ Sprint 2 YouTube Video Link –
+* Sprint 2 pt. 2 Retrospective -  
  
 ---
 
