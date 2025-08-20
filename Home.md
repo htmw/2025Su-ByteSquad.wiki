@@ -120,7 +120,7 @@ _TBD_
 * 📄 Sprint 2 Presentation Slides (PPT) – 
 * 📄 Sprint 2 Presentation PDF – 
 * 🎞️ Sprint 2 YouTube Video Link –
-* Sprint 2 pt. 2 Retrospective -  
+* Sprint 2 Retrospective -  
  
 ---
 
