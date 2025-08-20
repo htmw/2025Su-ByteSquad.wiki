@@ -123,7 +123,7 @@ _TBD_
 ## Sprint Burndown Charts and Completed Tasks
 
 * <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/burndown-sprint1.png" target="_blank" rel="noopener">📊 Sprint 1 Burndown Chart (PNG)</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/completed-tasks-sprint1.png" target="_blank" rel="noopener">✅ Sprint 1 Completed Tasks (PNG)</a>
-* * <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Sprint%202%20Burndown.png" target="_blank" rel="noopener">📊 Sprint 2 Burndown Chart (PNG)</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Sprint%202%20Completed%20Tasks.png" target="_blank" rel="noopener">✅ Sprint 2 Completed Tasks (PNG)</a>
+* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Sprint%202%20Burndown.png" target="_blank" rel="noopener">📊 Sprint 2 Burndown Chart (PNG)</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Sprint%202%20Completed%20Tasks.png" target="_blank" rel="noopener">✅ Sprint 2 Completed Tasks (PNG)</a>
 
 
 ---
