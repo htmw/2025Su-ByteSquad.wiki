@@ -110,17 +110,18 @@ _TBD_
 * [🎞️ Sprint 0 Retrospective Link](https://youtu.be/OFbmCCuE8hs) 
 
 ### Sprint 1
-* [📄 Sprint 1 Presentation Slides (PPT)](https://github.com/user-attachments/files/21173971/Presentation.Sprint.1.pptx)
-* [📄 Sprint 1 Presentation PDF](https://github.com/user-attachments/files/21173969/Presentation.Sprint.1.pdf)
-* [🎞️ Sprint 1 YouTube Video Link](https://www.youtube.com/watch?v=Jy9AqGiXOtw)
-* [🎞️Sprint 1 Retrospective Link](https://www.youtube.com/watch?v=P07iDNSKf5Y)
-* [🎞️Sprint 1 Planning](https://youtu.be/0gHu5uCiG6M) 
+* [Sprint 1 Presentation Slides (PPT)](https://github.com/user-attachments/files/21173971/Presentation.Sprint.1.pptx)
+* [Sprint 1 Presentation PDF](https://github.com/user-attachments/files/21173969/Presentation.Sprint.1.pdf)
+* [Sprint 1 YouTube Video Link](https://www.youtube.com/watch?v=Jy9AqGiXOtw)
+* [Sprint 1 Retrospective Link](https://www.youtube.com/watch?v=P07iDNSKf5Y)
+* [Sprint 1 Planning](https://youtu.be/0gHu5uCiG6M) 
 
 ### Sprint 2
-* 📄 Sprint 2 Presentation Slides (PPT) – 
-* 📄 Sprint 2 Presentation PDF – 
-* 🎞️ Sprint 2 YouTube Video Link –
-* Sprint 2 Retrospective -  
+* Sprint 2 Presentation Slides (PPT) – 
+* Sprint 2 Presentation PDF – 
+* Sprint 2 YouTube Video Link –
+* Sprint 2 Retrospective - 
+* [Sprint 2 Planning](https://youtu.be/9Q-v_XbPw5w)
  
 ---
 
