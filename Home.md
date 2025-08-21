@@ -87,7 +87,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ---
 
 ## 📄 Technical Paper  
-*View Technical Paper as PDF | Download Technical Paper as Word
+* View Technical Paper as PDF | Download Technical Paper as Word
 
 ---
 
