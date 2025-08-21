@@ -69,7 +69,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 # 📦 Gymnetics Final Artifacts
 
 ## 🎥 Final MVP Demo
-* <a href="https://youtu.be/EyCnU1d1uXk" target="_blank" rel="noopener">Watch MVP Demo Video | Click Here to Download mp4 file
+* <a href="https://youtu.be/EyCnU1d1uXk" target="_blank" rel="noopener">Watch MVP Demo Video | [Click Here to Download mp4 file](https://github.com/htmw/2025Su-ByteSquad/releases/download/sprint-2-demo/Sprint.2.Demo.mp4)
 
 
 # 📘 Application Manuals
