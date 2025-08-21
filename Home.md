@@ -72,7 +72,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 * Watch MVP Demo Video | Click Here to Download mp4 file
 
 
-##📘 Application Manuals
+#📘 Application Manuals
 
 ### 🧑‍💻 User Manual  
 * View User Manual as PDF | Download User Manual as Word
