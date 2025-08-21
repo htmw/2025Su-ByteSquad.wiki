@@ -178,7 +178,8 @@ _TBD_
 ## Test Cases
 
 * <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Ftest-cases-sprint1.pdf" target="_blank" rel="noopener">📄 Sprint 1 Test Cases (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Ftest-cases-sprint1.xlsx" target="_blank" rel="noopener">📊 Sprint 1 Test Cases (Excel)</a>
-* <a href="https://docs.google.com/gview?embedded=1&url=PUT-ENCODED-URL-TO-S2-TEST-CASES-PDF" target="_blank" rel="noopener">Sprint 2 Test Cases (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=PUT-ENCODED-URL-TO-S2-TEST-CASES-XLSX" target="_blank" rel="noopener">Sprint 2 Test Cases (Excel)</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=https://github.com/htmw/2025Su-ByteSquad/blob/8abcd024a82267d478b6e52a15991514c18040ac/documents/Test%2520Cases%2520w_%2520User%2520Stories%2520-%2520Sprint%25202%2520Gymnetics%2520-%2520Sheet1.pdf" target="_blank" rel="noopener">📄 Sprint 2 Test Cases (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https://github.com/htmw/2025Su-ByteSquad/blob/8abcd024a82267d478b6e52a15991514c18040ac/documents/Test%2520Cases%2520w_%2520User%2520Stories%2520-%2520Sprint%25202%2520Gymnetics.xlsx" target="_blank" rel="noopener">📊 Sprint 2 Test Cases (Excel)</a>
+
 
 
 ---
