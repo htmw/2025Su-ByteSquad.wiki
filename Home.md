@@ -109,7 +109,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 * <a href="https://youtu.be/0gHu5uCiG6M" target="_blank" rel="noopener">View Sprint 1 Planning on YouTube</a>
 
 ### Sprint 2 
-* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fhtmw%2F2025Su-ByteSquad%2Fraw%2Ff08bb7037128353d6ef767a4edf3320aa66ba1f9%2Fdocuments%2FPresentation%20Sprint%202.pdf" target="_blank" rel="noopener">View Sprint 2 Presentation as PDF</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Presentation%20Sprint%202.pptx" download>Download Sprint 2 Presentation Slides as PPTX</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/cbbbea5d5b42b6b6845e75bbc19c685f1b99d6fa/documents/Presentation%20Sprint%202.pdf" target="_blank" rel="noopener">View Sprint 2 Presentation as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/cbbbea5d5b42b6b6845e75bbc19c685f1b99d6fa/documents/Presentation%20Sprint%202.pptx" target="_blank" rel="noopener">Download Sprint 2 Presentation as PPTX</a>
 * View Sprint 2 Presentation on YouTube – 
 * View Sprint 2 Retrospective on YouTube – 
 * <a href="https://youtu.be/9Q-v_XbPw5w" target="_blank" rel="noopener">View Sprint 2 Planning on YouTube</a>
