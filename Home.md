@@ -170,7 +170,8 @@ _TBD_
 ## User Stories w/ Acceptance Criteria
 
 * <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Fuser-stories-acceptance-criteria.pdf" target="_blank" rel="noopener">📄 Sprint 1 User Stories & Acceptance Criteria (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Fuser-stories-acceptance-criteria.xlsx" target="_blank" rel="noopener">📊 Sprint 1 User Stories & Acceptance Criteria (Excel)</a>
-* <a href="https://docs.google.com/gview?embedded=1&url=PUT-ENCODED-URL-TO-S2-USER-STORIES-PDF" target="_blank" rel="noopener">Sprint 2 User Stories w/ Acceptance Criteria (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=PUT-ENCODED-URL-TO-S2-USER-STORIES-XLSX" target="_blank" rel="noopener">Sprint 2 User Stories w/ Acceptance Criteria (Excel)</a>
+* <a href="https://docs.google.com/gview?embedded=1&url=https://github.com/htmw/2025Su-ByteSquad/blob/8abcd024a82267d478b6e52a15991514c18040ac/documents/Sprint%25202%2520backlog%2520-%2520Sheet1.pdf" target="_blank" rel="noopener">Sprint 2 User Stories w/ Acceptance Criteria (PDF)</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https://github.com/htmw/2025Su-ByteSquad/blob/8abcd024a82267d478b6e52a15991514c18040ac/documents/Sprint%25202%2520backlog%2520Excel.xlsx" target="_blank" rel="noopener">Sprint 2 User Stories w/ Acceptance Criteria (Excel)</a>
+
 
 ---
 
