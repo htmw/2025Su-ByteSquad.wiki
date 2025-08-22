@@ -10,7 +10,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ---
 
-## 👥 Team Byte Squad Members
+## 👥 Byte Squad Members
 
 <table>
   <tr>
