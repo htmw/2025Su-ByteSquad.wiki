@@ -57,8 +57,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" title="AWS"/>
 
 <!-- Stripe -->
-<img src="https://github.com/htmw/2025Su-ByteSquad/raw/6ff590a698a02d9da1e8553ffbc24854698b4ebf/documents/stripe%20icon.png" width="80" title="Stripe" />
-</p>
+<img src="https://github.com/htmw/2025Su-ByteSquad/raw/6ff590a698a02d9da1e8553ffbc24854698b4ebf/documents/stripe%20icon.png" width="40" height="40" title="Stripe" />
 
 <!-- Database -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" title="MySQL"/>
