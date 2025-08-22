@@ -39,7 +39,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ---
 
-## 📦 Languages and Tools
+## ⚙️ Languages and Tools
 
 <!-- Frontend -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" title="React"/>
@@ -66,7 +66,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ---
 
-# 📦 Gymnetics Final Artifacts
+# Gymnetics Final Artifacts
 
 ## 🎥 Final MVP Demo
 * <a href="https://youtu.be/EyCnU1d1uXk" target="_blank" rel="noopener">Watch MVP Demo Video | [Click Here to Download mp4 file](https://github.com/htmw/2025Su-ByteSquad/releases/download/sprint-2-demo/Sprint.2.Demo.mp4)
@@ -95,7 +95,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ---
 
-##  Sprint Presentations
+## 🏃‍♀️ Sprint Presentations
 
 ### Sprint 0 
 * <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681445%2FSprint.0.pdf" target="_blank" rel="noopener">View Sprint 0 Presentation as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681440%2FSprint.0.pptx" target="_blank" rel="noopener">Download Sprint 0 Presentation Slides PPTX</a>
