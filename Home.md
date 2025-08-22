@@ -50,13 +50,13 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" title="Java"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" title="Spring Boot"/>
 
-<!-- API / AI -->
+<!-- DeepSeek (via Wikimedia Commons) -->
 <img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/DeepSeek_logo.svg" width="40" title="DeepSeek"/>
 
-<!-- DevOps -->
+<!-- AWS (Devicons) -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" title="AWS"/>
 
-<!-- Stripe -->
+<!-- Stripe (via Wikimedia Commons) -->
 <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Stripe_Logo%2C_revised_2016.svg" width="80" title="Stripe"/>
 
 <!-- Database -->
