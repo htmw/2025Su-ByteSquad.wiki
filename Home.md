@@ -54,10 +54,10 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/deepseek-social-preview.png" width="40" title="Deep Seek API"/>
 
 <!-- DevOps -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" width="40" title="AWS"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" title="AWS"/>
 
 <!-- Stripe (Custom Link) -->
-<img src="https://raw.githubusercontent.com/stripe/stripe-brand/main/logo/stripe-logo-horizontal.png" width="80" title="Stripe"/>
+<img src="https://storage.googleapis.com/stripe-sample-images/logo-Stripe.svg" width="80" title="Stripe"/>
 
 <!-- Database -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" title="MySQL"/>
