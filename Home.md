@@ -50,14 +50,15 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" title="Java"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" title="Spring Boot"/>
 
-<!-- DeepSeek (via Wikimedia Commons) -->
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/DeepSeek_logo.svg/40px-DeepSeek_logo.svg.png" width="40" title="DeepSeek" />
+<!-- DeepSeek -->
+<img src="https://github.com/htmw/2025Su-ByteSquad/raw/6ff590a698a02d9da1e8553ffbc24854698b4ebf/documents/deep%20seek%20icon.png" width="40" title="DeepSeek" />
 
 <!-- AWS (Devicons) -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" title="AWS"/>
 
-<!-- Stripe (via Wikimedia Commons) -->
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Stripe_Logo%2C_revised_2016.svg/80px-Stripe_Logo%2C_revised_2016.svg.png" width="80" title="Stripe" />
+<!-- Stripe -->
+<img src="https://github.com/htmw/2025Su-ByteSquad/raw/6ff590a698a02d9da1e8553ffbc24854698b4ebf/documents/stripe%20icon.png" width="80" title="Stripe" />
+</p>
 
 <!-- Database -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40" title="MySQL"/>
