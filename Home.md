@@ -85,7 +85,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ---
 
 ## 🔌 API Documentation  
-* View API Documentation as PDF | Download API Documentation as Word
+* [📖 View API Documentation as PDF](https://github.com/htmw/2025Su-ByteSquad/blob/3ff73d2a9157ed5d4a4b07acc5b62e00b13caf31/documents/Api%20Documentation.pdf) | [⬇️ Download API Documentation as DOCX](https://github.com/htmw/2025Su-ByteSquad/raw/3ff73d2a9157ed5d4a4b07acc5b62e00b13caf31/documents/Api%20Documentation.docx)
 ---
 
 ## 📄 Technical Paper  
