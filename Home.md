@@ -79,7 +79,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 
 ### ⚙️ Deployment Manual  
-* [📖 View Deployment Manual as PDF)](https://github.com/htmw/2025Su-ByteSquad/blob/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.pdf) | [⬇️ Download Deployment Manual as Word)](https://github.com/htmw/2025Su-ByteSquad/raw/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.docx)
+* [📖 View Deployment Manual as PDF](https://github.com/htmw/2025Su-ByteSquad/blob/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.pdf) | [⬇️ Download Deployment Manual as Word)](https://github.com/htmw/2025Su-ByteSquad/raw/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.docx)
 
 
 ---
