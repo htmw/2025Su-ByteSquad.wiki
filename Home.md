@@ -88,7 +88,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ---
 
 ## 📄 Technical Paper  
-* [View Technical Paper as PDF)] (https://github.com/htmw/2025Su-ByteSquad/blob/0b22d13e5f5251755d46c270d304663d568b4c59/documents/Gymnetics%20Technical%20Paper.pdf) | [Download Technical Paper as Word(https://github.com/htmw/2025Su-ByteSquad/blob/0b22d13e5f5251755d46c270d304663d568b4c59/documents/Gymnetics%20Technical%20Paper.docx)
+*[📖 View Technical Paper as PDF](https://github.com/htmw/2025Su-ByteSquad/blob/0b22d13e5f5251755d46c270d304663d568b4c59/documents/Gymnetics%20Technical%20Paper.pdf) | [⬇️ Download Technical Paper as Word](https://github.com/htmw/2025Su-ByteSquad/raw/0b22d13e5f5251755d46c270d304663d568b4c59/documents/Gymnetics%20Technical%20Paper.docx)
 
 ---
 
