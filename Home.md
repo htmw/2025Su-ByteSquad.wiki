@@ -167,7 +167,13 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ## User Stories w/ Acceptance Criteria
 
-* <a href="documents/Test%20Cases%20w_%20User%20Stories%20-%20Sprint%202%20Gymnetics%20-%20Sheet1.pdf" target="_blank" rel="noopener">📄View Sprint 1 User Stories & Acceptance Criteria as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Fuser-stories-acceptance-criteria.xlsx" target="_blank" rel="noopener">📊Download Sprint 1 User Stories & Acceptance Criteria as Excel</a>
+* <a href="documents/Test%20Cases%20w_%20User%20Stories%20-%20Sprint%202%20Gymnetics%20-%20Sheet1.pdf" target="_blank" rel="noopener">
+  📄 View Sprint 1 User Stories & Acceptance Criteria as PDF
+</a> 
+| 
+<a href="documents/user-stories-acceptance-criteria.xlsx" target="_blank" rel="noopener">
+  📊 Download Sprint 1 User Stories & Acceptance Criteria as Excel
+</a>
 * <a href="https://docs.google.com/gview?embedded=1&url=https://github.com/htmw/2025Su-ByteSquad/blob/8abcd024a82267d478b6e52a15991514c18040ac/documents/Sprint%25202%2520backlog%2520-%2520Sheet1.pdf" target="_blank" rel="noopener">View Sprint 2 User Stories w/ Acceptance Criteria as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https://github.com/htmw/2025Su-ByteSquad/blob/8abcd024a82267d478b6e52a15991514c18040ac/documents/Sprint%25202%2520backlog%2520Excel.xlsx" target="_blank" rel="noopener">Download Sprint 2 User Stories w/ Acceptance Criteria as Excel</a>
 
 
