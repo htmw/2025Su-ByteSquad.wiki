@@ -100,7 +100,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ## 🏃‍♀️ Sprint Presentations
 
 ### Sprint 0 
-* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681445%2FSprint.0.pdf" target="_blank" rel="noopener">View Sprint 0 Presentation as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681440%2FSprint.0.pptx" target="_blank" rel="noopener">Download Sprint 0 Presentation Slides PPTX</a>
+* <a href="/blob/main/documents/Sprint%200%20Presentation%20PDF.pdf" target="_blank" rel="noopener">View Sprint 0 Presentation as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F20681440%2FSprint.0.pptx" target="_blank" rel="noopener">Download Sprint 0 Presentation Slides PPTX</a>
 * <a href="https://youtu.be/vF2XdLzFows" target="_blank" rel="noopener">View Sprint 0 Presentation on YouTube</a>
 * <a href="https://youtu.be/OFbmCCuE8hs" target="_blank" rel="noopener">View Sprint 0 Retrospective on YouTube</a>
 
