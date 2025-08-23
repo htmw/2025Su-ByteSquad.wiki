@@ -113,8 +113,8 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ### Sprint 2 
 * <a href="../blob/main/documents/Presentation%20Sprint%202.pdf" target="_blank" rel="noopener">View Sprint 2 Presentation as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/cbbbea5d5b42b6b6845e75bbc19c685f1b99d6fa/documents/Presentation%20Sprint%202.pptx" target="_blank" rel="noopener">Download Sprint 2 Presentation as PPTX</a>
 * <a href="https://youtu.be/0cPL0ROO-oA" target="_blank" rel="noopener">View Sprint 2 Presentation on YouTube</a> | <a href="https://github.com/htmw/2025Su-ByteSquad/raw/main/videos/Sprint%202/Sprint-2-Presentation-ByteSquad.mp4" target="_blank" rel="noopener">Download Sprint 2 Presentation Video (MP4)</a>
-* <a href="https://youtu.be/vnYSKNx32aM" target="_blank" rel="noopener">View Sprint 2 Retrospective on YouTube</a> | <a href="https://github.com/htmw/2025Su-ByteSquad/raw/main/videos/Sprint%202/Sprint-2-Retrospective-ByteSquad.mp4" target="_blank" rel="noopener">Download Sprint 2 Retrospective Video (MP4)</a>
-* <a href="https://youtu.be/9Q-v_XbPw5w" target="_blank" rel="noopener">View Sprint 2 Planning on YouTube</a> | <a href="https://github.com/htmw/2025Su-ByteSquad/raw/main/videos/Sprint%202/Sprint-2-Planning-ByteSquad.mp4" target="_blank" rel="noopener">Download Sprint 2 Planning Video (MP4)</a>
+* <a href="https://youtu.be/vnYSKNx32aM" target="_blank" rel="noopener">View Sprint 2 Retrospective on YouTube</a> | <a href="https://github.com/htmw/2025Su-ByteSquad/raw/main/videos/Sprint%202/Sprint-2-Retrospective-Byte-Squad.mp4" target="_blank" rel="noopener">Download Sprint 2 Retrospective Video (MP4)</a>
+* <a href="https://youtu.be/9Q-v_XbPw5w" target="_blank" rel="noopener">View Sprint 2 Planning on YouTube</a> | <a href="https://github.com/htmw/2025Su-ByteSquad/raw/main/videos/Sprint%202/Sprint-2-Planning-Byte-Squad.mp4" target="_blank" rel="noopener">Download Sprint 2 Planning Video (MP4)</a>
 
 ---
 
