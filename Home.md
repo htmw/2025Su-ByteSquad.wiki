@@ -78,7 +78,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 * <a href="https://github.com/htmw/2025Su-ByteSquad/blob/aebe822969d772b322b220193b7009cc98f010fa/documents/Gymnetics%20User%20Manual.pdf" target="_blank" rel="noopener">View User Manual as PDF | <a href="https://github.com/htmw/2025Su-ByteSquad/blob/aebe822969d772b322b220193b7009cc98f010fa/documents/Gymnetics%20User%20Manual.pptx" target="_blank" rel="noopener">Download User Manual as PPTX
 
 ### ⚙️ Deployment Manual  
-* [📖 View Deployment Manual as)](https://github.com/htmw/2025Su-ByteSquad/blob/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.pdf) | [⬇️ Download Deployment Manual (DOCX)](https://github.com/htmw/2025Su-ByteSquad/raw/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.docx)
+* [📖 View Deployment Manual as PDF)](https://github.com/htmw/2025Su-ByteSquad/blob/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.pdf) | [⬇️ Download Deployment Manual as Word)](https://github.com/htmw/2025Su-ByteSquad/raw/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.docx)
 
 
 ---
@@ -88,7 +88,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ---
 
 ## 📄 Technical Paper  
-* View Technical Paper as PDF | Download Technical Paper as Word
+* [View Technical Paper as PDF)] (https://github.com/htmw/2025Su-ByteSquad/blob/0b22d13e5f5251755d46c270d304663d568b4c59/documents/Gymnetics%20Technical%20Paper.pdf) | [Download Technical Paper as Word(https://github.com/htmw/2025Su-ByteSquad/blob/0b22d13e5f5251755d46c270d304663d568b4c59/documents/Gymnetics%20Technical%20Paper.docx)
 
 ---
 
