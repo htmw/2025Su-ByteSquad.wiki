@@ -127,7 +127,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ---
 ## Team Working Agreement
 
-* <a href="https://docs.google.com/gview?embedded=1&url=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Fworking-agreement.pdf" target="_blank" rel="noopener">📄 View Working Agreement as PDF</a>
+* <a href="../blob/main/documents/working-agreement.pdf" target="_blank" rel="noopener">📄 View Working Agreement as PDF</a>
 
 ---
 
