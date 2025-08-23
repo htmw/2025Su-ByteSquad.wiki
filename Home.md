@@ -69,13 +69,14 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 # Gymnetics Final Artifacts
 
 ## 🎥 Final MVP Demo
-* [Watch MVP Demo Video](<a href="https://youtu.be/EyCnU1d1uXk" target="_blank" rel="noopener">) | [Click Here to Download mp4 file](https://github.com/htmw/2025Su-ByteSquad/releases/download/sprint-2-demo/Sprint.2.Demo.mp4)
+* [▶️ Watch MVP Demo Video](https://youtu.be/EyCnU1d1uXk) | [⬇️ Click Here to Download MP4 file](https://github.com/htmw/2025Su-ByteSquad/releases/download/sprint-2-demo/Sprint.2.Demo.mp4)
 
 
 # 📘 Application Manuals
 
 ### 🧑‍💻 User Manual  
-* [View User Manual as PDF](<a href="https://github.com/htmw/2025Su-ByteSquad/blob/aebe822969d772b322b220193b7009cc98f010fa/documents/Gymnetics%20User%20Manual.pdf" target="_blank" rel="noopener">) | [Download User Manual as PPTX]<a href="https://github.com/htmw/2025Su-ByteSquad/blob/aebe822969d772b322b220193b7009cc98f010fa/documents/Gymnetics%20User%20Manual.pptx" target="_blank" rel="noopener">
+* [📖 View User Manual as PDF](https://github.com/htmw/2025Su-ByteSquad/blob/aebe822969d772b322b220193b7009cc98f010fa/documents/Gymnetics%20User%20Manual.pdf) | [⬇️ Download User Manual as PPTX](https://github.com/htmw/2025Su-ByteSquad/raw/aebe822969d772b322b220193b7009cc98f010fa/documents/Gymnetics%20User%20Manual.pptx)
+
 
 ### ⚙️ Deployment Manual  
 * [📖 View Deployment Manual as PDF)](https://github.com/htmw/2025Su-ByteSquad/blob/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.pdf) | [⬇️ Download Deployment Manual as Word)](https://github.com/htmw/2025Su-ByteSquad/raw/add36ecf544be30bf8c111da9cebda3035a23cbf/Deployment%20Manual.docx)
