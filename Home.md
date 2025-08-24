@@ -100,7 +100,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 ## 🏃‍♀️ Sprint Presentations
 
 ### Sprint 0 
-* <a href="../blob/main/documents/Sprint%200%20Presentation%20PDF.pdf" target="_blank" rel="noopener">View Sprint 1 Presentation as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fgithub.com%2Fuser-attachments%2Ffiles%2F21173971%2FPresentation.Sprint.1.pptx" target="_blank" rel="noopener">Download Sprint 0 Presentation Slides as PPTX</a>
+* <a href="../blob/main/documents/Sprint%200%20Presentation%20PDF.pdf" target="_blank" rel="noopener">View Sprint 1 Presentation as PDF</a> | <a href="../blob/main/documents/Presentation%20Sprint%201%20.pptx" target="_blank" rel="noopener">Download Sprint 0 Presentation Slides as PPTX</a>
 
 * <a href="https://youtu.be/vF2XdLzFows" target="_blank" rel="noopener">View Sprint 0 Presentation on YouTube</a> | <a href="https://github.com/htmw/2025Su-ByteSquad/raw/main/videos/Sprint%200/Gymnetics-Sprint-0-Byte-Squad.mp4" target="_blank" rel="noopener">Download Sprint 0 Presentation Video (MP4)</a>
 * <a href="https://youtu.be/OFbmCCuE8hs" target="_blank" rel="noopener">View Sprint 0 Retrospective on YouTube</a> | <a href="https://github.com/htmw/2025Su-ByteSquad/raw/main/videos/Sprint%200/Sprint-0-Retrospective-ByteSquad.mp4" target="_blank" rel="noopener">Download Sprint 0 Retrospective Video (MP4)</a>
