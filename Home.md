@@ -175,7 +175,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ## Test Cases
 
-* <a href="../blob/main/documents/test-cases-sprint1.pdf" target="_blank" rel="noopener">📄View Sprint 1 Test Cases as PDF</a> | <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fhtmw%2F2025Su-ByteSquad%2Fmain%2Fdocuments%2Ftest-cases-sprint1.xlsx" target="_blank" rel="noopener">📊Download Sprint 1 Test Cases as Excel</a>
+* <a href="../blob/main/documents/test-cases-sprint1.pdf" target="_blank" rel="noopener">📄View Sprint 1 Test Cases as PDF</a> | <a href="../blob/main/documents/test-cases-sprint1.xlsx" target="_blank" rel="noopener">📊Download Sprint 1 Test Cases as Excel</a>
 * <a href="../blob/main/documents/Test%20Cases%20w_%20User%20Stories%20-%20Sprint%202%20Gymnetics%20-%20Sheet1.pdf" target="_blank" rel="noopener">📄View Sprint 2 Test Cases as PDF</a> | <a href="../blob/main/documents/Test%20Cases%20w_%20User%20Stories%20-%20Sprint%202%20Gymnetics.xlsx" target="_blank" rel="noopener">📊Download Sprint 2 Test Cases as Excel</a>
 
 
