@@ -120,8 +120,8 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ## Sprint Burndown Charts and Completed Tasks
 
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/burndown-sprint1.png" target="_blank" rel="noopener">📊 View Sprint 1 Burndown Chart as PNG</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/completed-tasks-sprint1.png" target="_blank" rel="noopener">✅ View Sprint 1 Completed Tasks as PNG</a>
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Sprint%202%20Burndown.png" target="_blank" rel="noopener">📊 View Sprint 2 Burndown Chart as PNG</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Sprint%202%20Completed%20Tasks.png" target="_blank" rel="noopener">✅ View Sprint 2 Completed Tasks as PNG</a>
+* <a href="../blob/main/documents/burndown-sprint1.png" target="_blank" rel="noopener">📊 View Sprint 1 Burndown Chart as PNG</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/completed-tasks-sprint1.png" target="_blank" rel="noopener">✅ View Sprint 1 Completed Tasks as PNG</a>
+* <a href="../blob/main/documents/Sprint%202%20Burndown.png" target="_blank" rel="noopener">📊 View Sprint 2 Burndown Chart as PNG</a> | <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/Sprint%202%20Completed%20Tasks.png" target="_blank" rel="noopener">✅ View Sprint 2 Completed Tasks as PNG</a>
 
 
 ---
