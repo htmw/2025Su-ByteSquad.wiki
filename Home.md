@@ -133,12 +133,12 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 
 ## Diagrams
 
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/er-diagram.png" target="_blank" rel="noopener"> View ER Diagram</a>
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/state-diagram.png" target="_blank" rel="noopener"> View State Diagram</a>
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/class-diagram.png" target="_blank" rel="noopener">View Class Diagram</a>
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/sequence-diagram.png" target="_blank" rel="noopener">View Sequence Diagram</a>
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/context-diagram.png" target="_blank" rel="noopener">View Context Diagram</a>
-* <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/architecture-diagram.png" target="_blank" rel="noopener">View Architecture Diagram</a>
+* <a href="../blob/main/documents/er-diagram.png" target="_blank" rel="noopener"> View ER Diagram</a>
+* <a href="../blob/main/documents/state-diagram.png" target="_blank" rel="noopener"> View State Diagram</a>
+* <a href="../blob/main/documents/class-diagram.png" target="_blank" rel="noopener">View Class Diagram</a>
+* <a href="../blob/main/documents/sequence-diagram.png" target="_blank" rel="noopener">View Sequence Diagram</a>
+* <a href="../blob/main/documents/context-diagram.png" target="_blank" rel="noopener">View Context Diagram</a>
+* <a href="../blob/main/documents/architecture-diagram.png" target="_blank" rel="noopener">View Architecture Diagram</a>
 
 ---
 
