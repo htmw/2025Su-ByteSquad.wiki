@@ -155,7 +155,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
       <p align="center"><b>Maria</b></p>
     </td>
     <td>
-      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png" target="_blank" rel="noopener">
+      <a href="../blob/main/documents/persona-james.png" target="_blank" rel="noopener">
         <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-james.png" width="300"/>
       </a>
       <p align="center"><b>James</b></p>
