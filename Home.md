@@ -149,7 +149,7 @@ The Gymnetics web application is a smart  supplement, nutrition, and fitness pl
 <table>
   <tr>
     <td>
-      <a href="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png" target="_blank" rel="noopener">
+      <a href="../blob/main/documents/persona-maria.png" target="_blank" rel="noopener">
         <img src="https://raw.githubusercontent.com/htmw/2025Su-ByteSquad/main/documents/persona-maria.png" width="300"/>
       </a>
       <p align="center"><b>Maria</b></p>
